@@ -1,4 +1,4 @@
-# Rural Health Policy Digest — 2026-11-29
+# Rural Health Policy Digest — 2026-11-30
 
 _Automated rule-based summary of 10 rural-relevant news items from multiple feeds._
 
@@ -6,6 +6,9 @@ _Automated rule-based summary of 10 rural-relevant news items from multiple feed
 
 ## What Changed in Rural Health Policy Today
 
+- [KFF_Health_News] Doctors Struggle To Save Babies After Parents Refuse Vitamin K — (_Mon, 30 Nov 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/public-health/doctors-struggle-to-save-babies-from-bleeding-out-after-parents-refuse-vitamin-k/)
+- [KFF_Health_News] A Little Extra Weight May Benefit Older People — (_Mon, 30 Nov 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/aging/bmi-older-adults-extra-weight-longevity-obesity-paradox-new-old-age/)
+- [KFF_Health_News] He Thought It Was a $49 Video Health Consult. Why Did It Cost So Much More? — (_Mon, 30 Nov 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/health-care-costs/telehealth-amazon-one-medical-texas-bill-of-the-month-november-2026/)
 - [KFF_Health_News] Listen to the Latest ‘KFF Health News Minute’ — (_Wed, 25 Nov 2026 10:00:30 +0000_) — [Link](https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/)
 - [KFF_Health_News] Sticker Shock Looms as a Major Challenge in Push for Single-Payer Healthcare — (_Wed, 25 Nov 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/health-industry/universal-healthcare-single-payer-medicare-for-all-costs-oregon-midterm-election/)
 - [KFF_Health_News] Medicare Open Enrollment: Here’s What’s Changing, and What Mistakes To Avoid — (_Wed, 25 Nov 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/insurance/medicare-open-enrollment-guide-medicare-advantage-medigap-part-d-drugs-premiums/)
@@ -13,9 +16,6 @@ _Automated rule-based summary of 10 rural-relevant news items from multiple feed
 - [KFF_Health_News] When Disaster Strikes, Medicaid Work Rules Add Barriers for Potential Enrollees — (_Tue, 24 Nov 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/medicaid/natural-disasters-medicaid-work-requirements-eligibility-barriers-hawaii/)
 - [KFF_Health_News] As States Lose OB-GYNs, Some Look To Limit Medical Malpractice Risk — (_Tue, 24 Nov 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/health-industry/birth-injury-lawsuits-restrictions-ob-gyn-exodus-malpractice-risk/)
 - [KFF_Health_News] ‘Medicare for All’ Is Back on Drawing Board. Does It Stand a Better Chance This Time? — (_Mon, 23 Nov 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/insurance/congress-democrats-medicare-for-all-unity-challenge-universal-healthcare/)
-- [KFF_Health_News] ‘Smart’ Implants Are Driving Up Health Costs — Even When Patients Don’t Ask for Them — (_Mon, 23 Nov 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/health-industry/smart-joint-implants-knees-health-costs-patients-surprised/)
-- [KFF_Health_News] Reporters Talk Measles, Pediatric Care, and Democrats’ Post-Election Healthcare Agenda — (_Sat, 21 Nov 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/on-air/november-21-2026-measles-pediatric-care-democrats-healthcare-agenda/)
-- [KFF_Health_News] Democrats Demand Answers From Oz After Delay in $50B Rural Health Awards — (_Fri, 20 Nov 2026 21:50:27 +0000_) — [Link](https://kffhealthnews.org/rural-health/rural-health-transformation-fund-delays-democrats-demand-answers-mehmet-oz/)
 
 ## Top Risks for Rural Hospitals and Clinics
 
@@ -24,7 +24,6 @@ _Automated rule-based summary of 10 rural-relevant news items from multiple feed
 ## Opportunities & Funding Signals
 
 - [KFF_Health_News] ‘Medicare for All’ Is Back on Drawing Board. Does It Stand a Better Chance This Time? — (_Mon, 23 Nov 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/insurance/congress-democrats-medicare-for-all-unity-challenge-universal-healthcare/)
-- [KFF_Health_News] Democrats Demand Answers From Oz After Delay in $50B Rural Health Awards — (_Fri, 20 Nov 2026 21:50:27 +0000_) — [Link](https://kffhealthnews.org/rural-health/rural-health-transformation-fund-delays-democrats-demand-answers-mehmet-oz/)
 
 ## Legislation & Regulations to Watch
 
@@ -33,8 +32,6 @@ _Automated rule-based summary of 10 rural-relevant news items from multiple feed
 - [KFF_Health_News] When Disaster Strikes, Medicaid Work Rules Add Barriers for Potential Enrollees — (_Tue, 24 Nov 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/medicaid/natural-disasters-medicaid-work-requirements-eligibility-barriers-hawaii/)
 - [KFF_Health_News] As States Lose OB-GYNs, Some Look To Limit Medical Malpractice Risk — (_Tue, 24 Nov 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/health-industry/birth-injury-lawsuits-restrictions-ob-gyn-exodus-malpractice-risk/)
 - [KFF_Health_News] ‘Medicare for All’ Is Back on Drawing Board. Does It Stand a Better Chance This Time? — (_Mon, 23 Nov 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/insurance/congress-democrats-medicare-for-all-unity-challenge-universal-healthcare/)
-- [KFF_Health_News] ‘Smart’ Implants Are Driving Up Health Costs — Even When Patients Don’t Ask for Them — (_Mon, 23 Nov 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/health-industry/smart-joint-implants-knees-health-costs-patients-surprised/)
-- [KFF_Health_News] Democrats Demand Answers From Oz After Delay in $50B Rural Health Awards — (_Fri, 20 Nov 2026 21:50:27 +0000_) — [Link](https://kffhealthnews.org/rural-health/rural-health-transformation-fund-delays-democrats-demand-answers-mehmet-oz/)
 
 ## Signals for Rural GME and Training Pipelines
 
