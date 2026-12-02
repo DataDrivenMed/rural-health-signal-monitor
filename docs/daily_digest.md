@@ -1,4 +1,4 @@
-# Rural Health Policy Digest — 2026-11-30
+# Rural Health Policy Digest — 2026-12-02
 
 _Automated rule-based summary of 10 rural-relevant news items from multiple feeds._
 
@@ -6,6 +6,8 @@ _Automated rule-based summary of 10 rural-relevant news items from multiple feed
 
 ## What Changed in Rural Health Policy Today
 
+- [KFF_Health_News] ICE Detention of Parents Threatens Health of Their Children With Disabilities — (_Tue, 01 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/mental-health/disabled-disabilities-children-health-impacts-immigrant-parents-detention-ice/)
+- [KFF_Health_News] The Calculated Risk of Going Without Health Insurance — (_Tue, 01 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/insurance/healthq-cost-vs-risk-of-going-without-health-insurance/)
 - [KFF_Health_News] Doctors Struggle To Save Babies After Parents Refuse Vitamin K — (_Mon, 30 Nov 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/public-health/doctors-struggle-to-save-babies-from-bleeding-out-after-parents-refuse-vitamin-k/)
 - [KFF_Health_News] A Little Extra Weight May Benefit Older People — (_Mon, 30 Nov 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/aging/bmi-older-adults-extra-weight-longevity-obesity-paradox-new-old-age/)
 - [KFF_Health_News] He Thought It Was a $49 Video Health Consult. Why Did It Cost So Much More? — (_Mon, 30 Nov 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/health-care-costs/telehealth-amazon-one-medical-texas-bill-of-the-month-november-2026/)
@@ -14,24 +16,21 @@ _Automated rule-based summary of 10 rural-relevant news items from multiple feed
 - [KFF_Health_News] Medicare Open Enrollment: Here’s What’s Changing, and What Mistakes To Avoid — (_Wed, 25 Nov 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/insurance/medicare-open-enrollment-guide-medicare-advantage-medigap-part-d-drugs-premiums/)
 - [KFF_Health_News] It’s the Paperwork, Not the Work, Causing Enrollees To Lose Medicaid in Nebraska — (_Wed, 25 Nov 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/health-care-costs/medicaid-work-requirements-new-rules-coverage-dropped-nebraska-rollout/)
 - [KFF_Health_News] When Disaster Strikes, Medicaid Work Rules Add Barriers for Potential Enrollees — (_Tue, 24 Nov 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/medicaid/natural-disasters-medicaid-work-requirements-eligibility-barriers-hawaii/)
-- [KFF_Health_News] As States Lose OB-GYNs, Some Look To Limit Medical Malpractice Risk — (_Tue, 24 Nov 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/health-industry/birth-injury-lawsuits-restrictions-ob-gyn-exodus-malpractice-risk/)
-- [KFF_Health_News] ‘Medicare for All’ Is Back on Drawing Board. Does It Stand a Better Chance This Time? — (_Mon, 23 Nov 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/insurance/congress-democrats-medicare-for-all-unity-challenge-universal-healthcare/)
 
 ## Top Risks for Rural Hospitals and Clinics
 
-- [KFF_Health_News] As States Lose OB-GYNs, Some Look To Limit Medical Malpractice Risk — (_Tue, 24 Nov 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/health-industry/birth-injury-lawsuits-restrictions-ob-gyn-exodus-malpractice-risk/)
+- [KFF_Health_News] The Calculated Risk of Going Without Health Insurance — (_Tue, 01 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/insurance/healthq-cost-vs-risk-of-going-without-health-insurance/)
 
 ## Opportunities & Funding Signals
 
-- [KFF_Health_News] ‘Medicare for All’ Is Back on Drawing Board. Does It Stand a Better Chance This Time? — (_Mon, 23 Nov 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/insurance/congress-democrats-medicare-for-all-unity-challenge-universal-healthcare/)
+- No clear grant/funding/payment opportunities detected today.
+
 
 ## Legislation & Regulations to Watch
 
 - [KFF_Health_News] Medicare Open Enrollment: Here’s What’s Changing, and What Mistakes To Avoid — (_Wed, 25 Nov 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/insurance/medicare-open-enrollment-guide-medicare-advantage-medigap-part-d-drugs-premiums/)
 - [KFF_Health_News] It’s the Paperwork, Not the Work, Causing Enrollees To Lose Medicaid in Nebraska — (_Wed, 25 Nov 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/health-care-costs/medicaid-work-requirements-new-rules-coverage-dropped-nebraska-rollout/)
 - [KFF_Health_News] When Disaster Strikes, Medicaid Work Rules Add Barriers for Potential Enrollees — (_Tue, 24 Nov 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/medicaid/natural-disasters-medicaid-work-requirements-eligibility-barriers-hawaii/)
-- [KFF_Health_News] As States Lose OB-GYNs, Some Look To Limit Medical Malpractice Risk — (_Tue, 24 Nov 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/health-industry/birth-injury-lawsuits-restrictions-ob-gyn-exodus-malpractice-risk/)
-- [KFF_Health_News] ‘Medicare for All’ Is Back on Drawing Board. Does It Stand a Better Chance This Time? — (_Mon, 23 Nov 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/insurance/congress-democrats-medicare-for-all-unity-challenge-universal-healthcare/)
 
 ## Signals for Rural GME and Training Pipelines
 
