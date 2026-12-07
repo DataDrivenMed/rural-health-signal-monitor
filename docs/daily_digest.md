@@ -1,4 +1,4 @@
-# Rural Health Policy Digest — 2026-12-06
+# Rural Health Policy Digest — 2026-12-07
 
 _Automated rule-based summary of 10 rural-relevant news items from multiple feeds._
 
@@ -6,6 +6,7 @@ _Automated rule-based summary of 10 rural-relevant news items from multiple feed
 
 ## What Changed in Rural Health Policy Today
 
+- [KFF_Health_News] States Seek New Momentum for Businesses To Pay ‘Fair Share’ of Medicaid — (_Mon, 07 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/medicaid/medicaid-employers-pay-fair-share-low-wage-workers-becerra-california-new-jersey/)
 - [KFF_Health_News] Journalists Discuss Iowa Lead Detonation, ‘Medicare for All,’ and ACA Open Enrollment — (_Sat, 05 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/on-air/december-5-2026-caregiving-m4a-iowa-lead-upf-measles-aca-open-enrollment/)
 - [KFF_Health_News] A Billionaire and a Senator Propose Ideas To Fix US Healthcare — (_Fri, 04 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/health-care-costs/mark-cuban-andy-kim-how-would-you-fix-it-american-healthcare-wamu-health-hub/)
 - [KFF_Health_News] How Shaq’s Company Piggybacked Onto a $16M Medicaid Contract — (_Fri, 04 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/medicaid/shaquille-oneal-medicaid-eligibility-work-requirements-contract-piggybacking-missouri/)
@@ -15,10 +16,10 @@ _Automated rule-based summary of 10 rural-relevant news items from multiple feed
 - [KFF_Health_News] Gavin Newsom Took On Homelessness. As He Exits, California’s Crisis Remains. — (_Wed, 02 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/health-industry/gavin-newsom-homelessness-crisis-promises-affordable-housing-california-governor/)
 - [KFF_Health_News] The Calculated Risk of Going Without Health Insurance — (_Tue, 01 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/insurance/healthq-cost-vs-risk-of-going-without-health-insurance/)
 - [KFF_Health_News] ICE Detention of Parents Threatens Health of Their Children With Disabilities — (_Tue, 01 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/mental-health/disabled-disabilities-children-health-impacts-immigrant-parents-detention-ice/)
-- [KFF_Health_News] Doctors Struggle To Save Babies After Parents Refuse Vitamin K — (_Mon, 30 Nov 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/public-health/doctors-struggle-to-save-babies-from-bleeding-out-after-parents-refuse-vitamin-k/)
 
 ## Top Risks for Rural Hospitals and Clinics
 
+- [KFF_Health_News] States Seek New Momentum for Businesses To Pay ‘Fair Share’ of Medicaid — (_Mon, 07 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/medicaid/medicaid-employers-pay-fair-share-low-wage-workers-becerra-california-new-jersey/)
 - [KFF_Health_News] Hidden Risk: How Alcohol Contributes to the US Suicide Crisis — (_Thu, 03 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/mental-health/suicide-prevention-alcohol-eleven-minutes/)
 - [KFF_Health_News] Gavin Newsom Took On Homelessness. As He Exits, California’s Crisis Remains. — (_Wed, 02 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/health-industry/gavin-newsom-homelessness-crisis-promises-affordable-housing-california-governor/)
 - [KFF_Health_News] The Calculated Risk of Going Without Health Insurance — (_Tue, 01 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/insurance/healthq-cost-vs-risk-of-going-without-health-insurance/)
@@ -29,6 +30,7 @@ _Automated rule-based summary of 10 rural-relevant news items from multiple feed
 
 ## Legislation & Regulations to Watch
 
+- [KFF_Health_News] States Seek New Momentum for Businesses To Pay ‘Fair Share’ of Medicaid — (_Mon, 07 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/medicaid/medicaid-employers-pay-fair-share-low-wage-workers-becerra-california-new-jersey/)
 - [KFF_Health_News] Journalists Discuss Iowa Lead Detonation, ‘Medicare for All,’ and ACA Open Enrollment — (_Sat, 05 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/on-air/december-5-2026-caregiving-m4a-iowa-lead-upf-measles-aca-open-enrollment/)
 - [KFF_Health_News] A Billionaire and a Senator Propose Ideas To Fix US Healthcare — (_Fri, 04 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/health-care-costs/mark-cuban-andy-kim-how-would-you-fix-it-american-healthcare-wamu-health-hub/)
 - [KFF_Health_News] How Shaq’s Company Piggybacked Onto a $16M Medicaid Contract — (_Fri, 04 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/medicaid/shaquille-oneal-medicaid-eligibility-work-requirements-contract-piggybacking-missouri/)
