@@ -1,4 +1,4 @@
-# Rural Health Policy Digest — 2026-12-11
+# Rural Health Policy Digest — 2026-12-12
 
 _Automated rule-based summary of 10 rural-relevant news items from multiple feeds._
 
@@ -6,6 +6,7 @@ _Automated rule-based summary of 10 rural-relevant news items from multiple feed
 
 ## What Changed in Rural Health Policy Today
 
+- [KFF_Health_News] In a Post-Election Haze, MAHA’s Path Snarled by Varying Priorities and Identities — (_Fri, 11 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/elections/maha-movement-midterms-priorities-identities-blur-future-agenda-calley-means-stephen-miller-rfk-jr/)
 - [KFF_Health_News] Listen to the Latest ‘KFF Health News Minute’ — (_Thu, 10 Dec 2026 10:00:31 +0000_) — [Link](https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/)
 - [KFF_Health_News] In Election Focused on Affordability, Voters in This California City Doubled a Soda Tax — (_Thu, 10 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/elections/berkeley-california-doubles-soda-tax-groceries-affordability-public-health/)
 - [KFF_Health_News] ACA Sign-Ups Expected To Decline Again With Enrollees Encountering New Hurdles — (_Wed, 09 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/insurance/obamacare-aca-marketplace-open-enrollment-new-rules-proof-identity/)
@@ -15,7 +16,6 @@ _Automated rule-based summary of 10 rural-relevant news items from multiple feed
 - [KFF_Health_News] States Seek New Momentum for Businesses To Pay ‘Fair Share’ of Medicaid — (_Mon, 07 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/medicaid/medicaid-employers-pay-fair-share-low-wage-workers-becerra-california-new-jersey/)
 - [KFF_Health_News] Journalists Discuss Iowa Lead Detonation, ‘Medicare for All,’ and ACA Open Enrollment — (_Sat, 05 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/on-air/december-5-2026-caregiving-m4a-iowa-lead-upf-measles-aca-open-enrollment/)
 - [KFF_Health_News] How Shaq’s Company Piggybacked Onto a $16M Medicaid Contract — (_Fri, 04 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/medicaid/shaquille-oneal-medicaid-eligibility-work-requirements-contract-piggybacking-missouri/)
-- [KFF_Health_News] A Billionaire and a Senator Propose Ideas To Fix US Healthcare — (_Fri, 04 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/health-care-costs/mark-cuban-andy-kim-how-would-you-fix-it-american-healthcare-wamu-health-hub/)
 
 ## Top Risks for Rural Hospitals and Clinics
 
@@ -27,11 +27,11 @@ _Automated rule-based summary of 10 rural-relevant news items from multiple feed
 
 ## Legislation & Regulations to Watch
 
+- [KFF_Health_News] In a Post-Election Haze, MAHA’s Path Snarled by Varying Priorities and Identities — (_Fri, 11 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/elections/maha-movement-midterms-priorities-identities-blur-future-agenda-calley-means-stephen-miller-rfk-jr/)
 - [KFF_Health_News] What the Democratic Turn in Texas Means for Abortion Access — (_Tue, 08 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/elections/texas-abortion-midterms-democratic-sweep-hinojosa-johnson-legislature/)
 - [KFF_Health_News] States Seek New Momentum for Businesses To Pay ‘Fair Share’ of Medicaid — (_Mon, 07 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/medicaid/medicaid-employers-pay-fair-share-low-wage-workers-becerra-california-new-jersey/)
 - [KFF_Health_News] Journalists Discuss Iowa Lead Detonation, ‘Medicare for All,’ and ACA Open Enrollment — (_Sat, 05 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/on-air/december-5-2026-caregiving-m4a-iowa-lead-upf-measles-aca-open-enrollment/)
 - [KFF_Health_News] How Shaq’s Company Piggybacked Onto a $16M Medicaid Contract — (_Fri, 04 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/medicaid/shaquille-oneal-medicaid-eligibility-work-requirements-contract-piggybacking-missouri/)
-- [KFF_Health_News] A Billionaire and a Senator Propose Ideas To Fix US Healthcare — (_Fri, 04 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/health-care-costs/mark-cuban-andy-kim-how-would-you-fix-it-american-healthcare-wamu-health-hub/)
 
 ## Signals for Rural GME and Training Pipelines
 
