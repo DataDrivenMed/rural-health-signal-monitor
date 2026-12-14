@@ -1,4 +1,4 @@
-# Rural Health Policy Digest — 2026-12-13
+# Rural Health Policy Digest — 2026-12-14
 
 _Automated rule-based summary of 10 rural-relevant news items from multiple feeds._
 
