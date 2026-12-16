@@ -1,6 +1,20 @@
 [
   {
     "source": "KFF_Health_News",
+    "title": "How Indiana Businesses Got Republicans and Democrats To Tackle Hospital Prices",
+    "summary": "Pushed by business leaders struggling with healthcare costs, Indiana legislators passed a law that threatens the tax-exempt status of major hospital systems that don\u2019t meet price limits set by the state.",
+    "published": "Wed, 16 Dec 2026 10:00:00 +0000",
+    "link": "https://kffhealthnews.org/health-care-costs/indiana-hospital-price-cap-tax-exempt-nonprofit-law-republicans-democrats/"
+  },
+  {
+    "source": "KFF_Health_News",
+    "title": "New Maternity Billing System Rollout Is No Bundle of Joy",
+    "summary": "For patients who are expecting, the scheduled Jan. 1 switch to \u00e0 la carte maternity care billing may result in more copayments and higher out-of-pocket costs.",
+    "published": "Wed, 16 Dec 2026 10:00:00 +0000",
+    "link": "https://kffhealthnews.org/health-industry/maternity-pregnancy-care-billing-coding-change-january-2027/"
+  },
+  {
+    "source": "KFF_Health_News",
     "title": "FEMA Delays Pushed These Rural Voters Toward Democrats. But a Fix Won\u2019t Be Easy.",
     "summary": "Six rural counties in western North Carolina that bore the brunt of Hurricane Helene flipped from red to blue, helping send a Democrat from their district to Congress for the first time in 16 years. They\u2019re still waiting on billions in recovery funding.",
     "published": "Tue, 15 Dec 2026 10:00:00 +0000",
@@ -54,19 +68,5 @@
     "summary": "The \"KFF Health News Minute\" brings original healthcare and health policy reporting from our newsroom to the airwaves each week.",
     "published": "Thu, 10 Dec 2026 10:00:31 +0000",
     "link": "https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/"
-  },
-  {
-    "source": "KFF_Health_News",
-    "title": "In Election Focused on Affordability, Voters in This California City Doubled a Soda Tax",
-    "summary": "Americans used their ballots in November to lodge complaints about inflation and affordability. But residents of Berkeley, California, voted to pay more for one common grocery list item: soda. The city doubled its tax on sugary drinks from 1 cent per fluid ounce to 2.",
-    "published": "Thu, 10 Dec 2026 10:00:00 +0000",
-    "link": "https://kffhealthnews.org/elections/berkeley-california-doubles-soda-tax-groceries-affordability-public-health/"
-  },
-  {
-    "source": "KFF_Health_News",
-    "title": "ACA Sign-Ups Expected To Decline Again With Enrollees Encountering New Hurdles",
-    "summary": "Those challenges, combined with another year of premium hikes, have led to projections that the number of people who opt for Affordable Care Act coverage is likely to be smaller this open enrollment season.",
-    "published": "Wed, 09 Dec 2026 10:00:00 +0000",
-    "link": "https://kffhealthnews.org/insurance/obamacare-aca-marketplace-open-enrollment-new-rules-proof-identity/"
   }
 ]
