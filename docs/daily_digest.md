@@ -1,4 +1,4 @@
-# Rural Health Policy Digest — 2026-12-18
+# Rural Health Policy Digest — 2026-12-19
 
 _Automated rule-based summary of 10 rural-relevant news items from multiple feeds._
 
@@ -6,6 +6,7 @@ _Automated rule-based summary of 10 rural-relevant news items from multiple feed
 
 ## What Changed in Rural Health Policy Today
 
+- [KFF_Health_News] Journalists Drill Down the Top Health Topics of 2026, From Measles to Opioid Payouts — (_Sat, 19 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/on-air/december-19-2026-measles-opioid-settlements-top-stories-2026/)
 - [KFF_Health_News] Inside Deloitte’s ‘Wizard of Oz’ Playbook To Deploy AI in Tennessee Medicaid — (_Fri, 18 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/medicaid/ai-artificial-intelligence-medicaid-deloitte-run-eligibility-systems-wizard-of-oz-tennessee/)
 - [KFF_Health_News] On Democrats’ To-Do List: Turn Promises Into Health Policy — (_Fri, 18 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/insurance/health-hub-democrats-to-do-list-health-policy-congress/)
 - [KFF_Health_News] Democrats Who Hyped ‘Medicare for All’ Now Face Financial and Political Hurdles — (_Fri, 18 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/health-care-costs/medicare-for-all-m4a-democrats-midterms-legislation-obstacles/)
@@ -15,7 +16,6 @@ _Automated rule-based summary of 10 rural-relevant news items from multiple feed
 - [KFF_Health_News] Planned Parenthood Sees ‘Redemption Arc’ as It Reopens Clinic in South — (_Thu, 17 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/health-industry/planned-parenthood-clinics-abortion-closed-reproductive-care-louisiana-new-orleans/)
 - [KFF_Health_News] Trump Administration Extends Obamacare Enrollment After Complaints About New ID Requirements — (_Wed, 16 Dec 2026 21:50:40 +0000_) — [Link](https://kffhealthnews.org/insurance/obamacare-aca-marketplace-deadlines-extended-open-enrollment-new-identity-rules/)
 - [KFF_Health_News] New Maternity Billing System Rollout Is No Bundle of Joy — (_Wed, 16 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/health-industry/maternity-pregnancy-care-billing-coding-change-january-2027/)
-- [KFF_Health_News] How Indiana Businesses Got Republicans and Democrats To Tackle Hospital Prices — (_Wed, 16 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/health-care-costs/indiana-hospital-price-cap-tax-exempt-nonprofit-law-republicans-democrats/)
 
 ## Top Risks for Rural Hospitals and Clinics
 
@@ -34,7 +34,6 @@ _Automated rule-based summary of 10 rural-relevant news items from multiple feed
 - [KFF_Health_News] Parents’ Fight for Coverage of Puzzling Pediatric Conditions Gets a MAHA Boost — (_Thu, 17 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/mental-health/pans-pandas-puzzling-pediatric-conditions-legislation-maha-movement-boost/)
 - [KFF_Health_News] Trump Administration Extends Obamacare Enrollment After Complaints About New ID Requirements — (_Wed, 16 Dec 2026 21:50:40 +0000_) — [Link](https://kffhealthnews.org/insurance/obamacare-aca-marketplace-deadlines-extended-open-enrollment-new-identity-rules/)
 - [KFF_Health_News] New Maternity Billing System Rollout Is No Bundle of Joy — (_Wed, 16 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/health-industry/maternity-pregnancy-care-billing-coding-change-january-2027/)
-- [KFF_Health_News] How Indiana Businesses Got Republicans and Democrats To Tackle Hospital Prices — (_Wed, 16 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/health-care-costs/indiana-hospital-price-cap-tax-exempt-nonprofit-law-republicans-democrats/)
 
 ## Signals for Rural GME and Training Pipelines
 
