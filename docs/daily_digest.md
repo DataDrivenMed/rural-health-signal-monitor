@@ -1,4 +1,4 @@
-# Rural Health Policy Digest — 2026-12-20
+# Rural Health Policy Digest — 2026-12-21
 
 _Automated rule-based summary of 10 rural-relevant news items from multiple feeds._
 
@@ -6,19 +6,21 @@ _Automated rule-based summary of 10 rural-relevant news items from multiple feed
 
 ## What Changed in Rural Health Policy Today
 
+- [KFF_Health_News] Insurance Executives Seek To Block Records Request That Would Reveal Names, Salaries — (_Mon, 21 Dec 2026 17:25:46 +0000_) — [Link](https://kffhealthnews.org/insurance/insurance-executives-lawsuit-records-request-shield-names-salaries-south-carolina-blue-cross-blue-shield/)
+- [KFF_Health_News] Listen: RFK Jr. Refloats Cloudy Claim About Measles Vaccine — (_Mon, 21 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/public-health/listen-rfk-jr-measles-vaccine-safety-misleading-claim-hawaii-governor/)
+- [KFF_Health_News] Tripp’s Tale: A Bowel Disease Often Kills Babies. This Is Life for a Toddler Who Survived. — (_Mon, 21 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/health-care-costs/nec-necrotizing-enterocolitis-premature-infants-preemies-bowel-disease-lawsuits-texas/)
+- [KFF_Health_News] Insurance Refused To Pay for a Toddler’s $335,000 Heart Surgery — (_Mon, 21 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/health-care-costs/insurance-child-surgery-nh-vermont-massachusetts-bill-of-the-month-december-2026/)
+- [KFF_Health_News] Gun Violence Is ‘Expensive Epidemic’ for Florida Hospitals Beset by New Financial Threats — (_Mon, 21 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/public-health/gun-violence-florida-hospitals-finances-medicaid-expansion-cuts/)
 - [KFF_Health_News] Journalists Drill Down the Top Health Topics of 2026, From Measles to Opioid Payouts — (_Sat, 19 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/on-air/december-19-2026-measles-opioid-settlements-top-stories-2026/)
 - [KFF_Health_News] Inside Deloitte’s ‘Wizard of Oz’ Playbook To Deploy AI in Tennessee Medicaid — (_Fri, 18 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/medicaid/ai-artificial-intelligence-medicaid-deloitte-run-eligibility-systems-wizard-of-oz-tennessee/)
 - [KFF_Health_News] On Democrats’ To-Do List: Turn Promises Into Health Policy — (_Fri, 18 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/insurance/health-hub-democrats-to-do-list-health-policy-congress/)
 - [KFF_Health_News] Democrats Who Hyped ‘Medicare for All’ Now Face Financial and Political Hurdles — (_Fri, 18 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/health-care-costs/medicare-for-all-m4a-democrats-midterms-legislation-obstacles/)
 - [KFF_Health_News] Immigrant Families Fear Seeking Medical Care, Creating a Children’s Health Crisis — (_Fri, 18 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/race-and-health/immigrant-parent-fears-avoiding-medical-care-for-kids-children-ice-detentions/)
-- [KFF_Health_News] Listen to the Latest ‘KFF Health News Minute’ — (_Thu, 17 Dec 2026 10:01:06 +0000_) — [Link](https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/)
-- [KFF_Health_News] Parents’ Fight for Coverage of Puzzling Pediatric Conditions Gets a MAHA Boost — (_Thu, 17 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/mental-health/pans-pandas-puzzling-pediatric-conditions-legislation-maha-movement-boost/)
-- [KFF_Health_News] Planned Parenthood Sees ‘Redemption Arc’ as It Reopens Clinic in South — (_Thu, 17 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/health-industry/planned-parenthood-clinics-abortion-closed-reproductive-care-louisiana-new-orleans/)
-- [KFF_Health_News] Trump Administration Extends Obamacare Enrollment After Complaints About New ID Requirements — (_Wed, 16 Dec 2026 21:50:40 +0000_) — [Link](https://kffhealthnews.org/insurance/obamacare-aca-marketplace-deadlines-extended-open-enrollment-new-identity-rules/)
-- [KFF_Health_News] New Maternity Billing System Rollout Is No Bundle of Joy — (_Wed, 16 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/health-industry/maternity-pregnancy-care-billing-coding-change-january-2027/)
 
 ## Top Risks for Rural Hospitals and Clinics
 
+- [KFF_Health_News] Insurance Executives Seek To Block Records Request That Would Reveal Names, Salaries — (_Mon, 21 Dec 2026 17:25:46 +0000_) — [Link](https://kffhealthnews.org/insurance/insurance-executives-lawsuit-records-request-shield-names-salaries-south-carolina-blue-cross-blue-shield/)
+- [KFF_Health_News] Gun Violence Is ‘Expensive Epidemic’ for Florida Hospitals Beset by New Financial Threats — (_Mon, 21 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/public-health/gun-violence-florida-hospitals-finances-medicaid-expansion-cuts/)
 - [KFF_Health_News] Inside Deloitte’s ‘Wizard of Oz’ Playbook To Deploy AI in Tennessee Medicaid — (_Fri, 18 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/medicaid/ai-artificial-intelligence-medicaid-deloitte-run-eligibility-systems-wizard-of-oz-tennessee/)
 - [KFF_Health_News] Immigrant Families Fear Seeking Medical Care, Creating a Children’s Health Crisis — (_Fri, 18 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/race-and-health/immigrant-parent-fears-avoiding-medical-care-for-kids-children-ice-detentions/)
 
@@ -28,12 +30,12 @@ _Automated rule-based summary of 10 rural-relevant news items from multiple feed
 
 ## Legislation & Regulations to Watch
 
+- [KFF_Health_News] Tripp’s Tale: A Bowel Disease Often Kills Babies. This Is Life for a Toddler Who Survived. — (_Mon, 21 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/health-care-costs/nec-necrotizing-enterocolitis-premature-infants-preemies-bowel-disease-lawsuits-texas/)
+- [KFF_Health_News] Insurance Refused To Pay for a Toddler’s $335,000 Heart Surgery — (_Mon, 21 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/health-care-costs/insurance-child-surgery-nh-vermont-massachusetts-bill-of-the-month-december-2026/)
+- [KFF_Health_News] Gun Violence Is ‘Expensive Epidemic’ for Florida Hospitals Beset by New Financial Threats — (_Mon, 21 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/public-health/gun-violence-florida-hospitals-finances-medicaid-expansion-cuts/)
 - [KFF_Health_News] Inside Deloitte’s ‘Wizard of Oz’ Playbook To Deploy AI in Tennessee Medicaid — (_Fri, 18 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/medicaid/ai-artificial-intelligence-medicaid-deloitte-run-eligibility-systems-wizard-of-oz-tennessee/)
 - [KFF_Health_News] On Democrats’ To-Do List: Turn Promises Into Health Policy — (_Fri, 18 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/insurance/health-hub-democrats-to-do-list-health-policy-congress/)
 - [KFF_Health_News] Democrats Who Hyped ‘Medicare for All’ Now Face Financial and Political Hurdles — (_Fri, 18 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/health-care-costs/medicare-for-all-m4a-democrats-midterms-legislation-obstacles/)
-- [KFF_Health_News] Parents’ Fight for Coverage of Puzzling Pediatric Conditions Gets a MAHA Boost — (_Thu, 17 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/mental-health/pans-pandas-puzzling-pediatric-conditions-legislation-maha-movement-boost/)
-- [KFF_Health_News] Trump Administration Extends Obamacare Enrollment After Complaints About New ID Requirements — (_Wed, 16 Dec 2026 21:50:40 +0000_) — [Link](https://kffhealthnews.org/insurance/obamacare-aca-marketplace-deadlines-extended-open-enrollment-new-identity-rules/)
-- [KFF_Health_News] New Maternity Billing System Rollout Is No Bundle of Joy — (_Wed, 16 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/health-industry/maternity-pregnancy-care-billing-coding-change-january-2027/)
 
 ## Signals for Rural GME and Training Pipelines
 
@@ -42,4 +44,5 @@ _Automated rule-based summary of 10 rural-relevant news items from multiple feed
 
 ## Notes for Louisiana / Deep South (LA, MS, AR, AL)
 
-- [KFF_Health_News] New Maternity Billing System Rollout Is No Bundle of Joy — (_Wed, 16 Dec 2026 10:00:00 +0000_) — [Link](https://kffhealthnews.org/health-industry/maternity-pregnancy-care-billing-coding-change-january-2027/)
+- No items explicitly mentioning Louisiana, Mississippi, Arkansas, or Alabama.
+
